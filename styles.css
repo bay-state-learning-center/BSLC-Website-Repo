@@ -1585,6 +1585,62 @@ footer {
   color: var(--ink-mid);
 }
 
+/* Financials & Accountability: a second cream band after the board,
+   reusing .board-section for background/padding and
+   .board-section-header for the centered h2. It's separated from the
+   board by the same thick divider used between staff stripes, so the
+   hairline top border and some top padding are dropped here. */
+.docs-section {
+  border-top: none;
+  padding-top: 3.5rem;
+}
+
+.docs-inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+}
+
+.docs-section .board-section-header {
+  margin-bottom: 1.5rem;
+}
+
+.docs-intro {
+  font-size: var(--fs-body);
+  line-height: 1.78;
+  color: var(--ink-body);
+  margin-bottom: 1.75rem;
+}
+
+.docs-list {
+  list-style: none;
+}
+
+.docs-list li {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.75rem;
+  padding: 0.5rem 0;
+  font-size: var(--fs-body);
+  line-height: 1.5;
+}
+
+.docs-list a {
+  color: var(--teal-dark);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(26,138,138,0.4);
+}
+
+.docs-list a:hover {
+  border-bottom-color: var(--teal-dark);
+}
+
+.docs-note {
+  font-size: var(--fs-meta);
+  letter-spacing: 0.04em;
+  color: var(--ink-mid);
+}
+
 .ll-section {
   background: var(--charcoal);
   padding: 4rem 2.5rem;
