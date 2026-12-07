@@ -1625,6 +1625,15 @@ footer {
   line-height: 1.5;
 }
 
+/* Optional explanatory line under a document link. flex-basis: 100%
+   forces it onto its own row inside the flex <li>. */
+.docs-detail {
+  flex-basis: 100%;
+  font-size: var(--fs-meta);
+  line-height: 1.5;
+  color: var(--ink-mid);
+}
+
 .docs-list a {
   color: var(--teal-dark);
   text-decoration: none;
